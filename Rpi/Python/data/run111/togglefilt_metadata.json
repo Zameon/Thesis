@@ -1,0 +1,9 @@
+{
+    "sampling_rate": 285,
+    "alpha": 0.001,
+    "dh": 120,
+    "dl": 60,
+    "noise_on": false,
+    "movement_on": true,
+    "axis": "X"
+}
